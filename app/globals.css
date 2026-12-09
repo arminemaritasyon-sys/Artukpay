@@ -64,3 +64,5 @@ table{font-variant-numeric:tabular-nums}
  .section-title h1{font-size:19px}
  .section-symbol{width:42px;height:42px}
 }
+
+@media(any-pointer:coarse){.icon-button,.round-tool,.quick-lock,.outline-button,.logout-link,.export-button,.back-link,.submit-button{min-height:48px}.icon-button,.round-tool{min-width:48px}.nav-item{min-height:72px}.auth-card input{min-height:50px}}
