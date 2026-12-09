@@ -6,3 +6,61 @@
 @media(max-width:1100px){.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.main-content{padding-right:22px;padding-left:22px}.topbar{padding-left:300px}}
 @media(max-width:760px){.topbar{height:64px;padding:0 14px;gap:9px}.sidebar{width:min(84vw,310px);transform:translateX(-102%);transition:transform .24s ease;z-index:60;padding-bottom:env(safe-area-inset-bottom)}.sidebar.open{transform:translateX(0)}.sidebar-brand{height:64px}.scrim{display:block;position:fixed;inset:64px 0 0;z-index:50;background:#0009;border:0}.menu-toggle{width:39px;height:39px}.quick-lock{height:40px;padding:0 11px;font-size:11px;gap:6px}.quick-lock svg{width:24px;height:24px}.round-tool{width:39px;height:39px}.main-content{margin:0;padding:86px 14px 24px}.page-heading{align-items:flex-start;gap:12px}.page-heading h1{font-size:25px}.page-heading>div>span{font-size:12px}.date-chip{font-size:10px;padding:8px 9px;white-space:nowrap}.metric-grid{gap:10px;margin-bottom:16px}.metric-card{min-height:128px;padding:15px;border-radius:14px}.metric-card>span{font-size:11px;max-width:76%}.metric-card strong{font-size:clamp(15px,4vw,19px)}.metric-card .metric-icon{right:11px;top:12px;width:27px;height:27px}.panel-card{padding:17px 13px 6px;border-radius:14px}.section-head h2{font-size:18px}.outline-button{font-size:10px;padding:8px}.page-footer{font-size:8px}.auth-brand{top:24px;left:20px}.auth-card{padding:27px 22px;border-radius:18px}.auth-card h1{font-size:24px}}
 @media(max-width:380px){.quick-lock span{display:none}.quick-lock{width:40px;justify-content:center;padding:0}.date-chip{display:none}.metric-card strong{font-size:15px}.metric-card{min-height:118px}}
+
+
+/* ArtukPay compact mobile and section pages */
+html,body{max-width:100%;overflow-x:clip}
+button,a{touch-action:manipulation}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #75adfa;outline-offset:3px}
+.topbar{padding-top:env(safe-area-inset-top);height:calc(76px + env(safe-area-inset-top))}
+.sidebar{padding-top:env(safe-area-inset-top)}
+.main-content{min-width:0}
+.panel-card,.section-card{min-width:0;max-width:100%}
+.table-scroll,.data-wrap{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}
+table{font-variant-numeric:tabular-nums}
+.section-page{min-height:100dvh;padding:calc(92px + env(safe-area-inset-top)) clamp(14px,3vw,36px) 36px max(14px,calc(280px + 24px));background:var(--bg);color:var(--text)}
+.section-top{display:flex;align-items:center;justify-content:space-between;max-width:1440px;margin:0 auto 16px;color:#8291a7;font-size:11px;letter-spacing:2px}
+.back-link{display:inline-flex;align-items:center;gap:8px;color:#aab8cb;text-decoration:none;letter-spacing:0;font-size:13px}
+.section-card{max-width:1440px;margin:0 auto;border:1px solid var(--line);background:#0d121b;border-radius:17px;padding:clamp(16px,2.4vw,26px);box-shadow:0 14px 45px #0002}
+.section-title{display:flex;align-items:center;gap:15px;margin-bottom:22px}
+.section-symbol{width:48px;height:48px;flex:none;border:1px solid #34577e;border-radius:14px;background:#1a2e48;color:#83b8ff;display:grid;place-items:center}
+.section-title h1{font-family:'Space Grotesk';font-size:25px;margin:0 0 4px}
+.section-description{margin:0;color:var(--muted);font-size:13px}
+.data-table{width:100%;min-width:720px;border-collapse:collapse}
+.data-table th{background:#273345;color:#dce4ee;padding:13px;text-align:left;font-size:12px;white-space:nowrap}
+.data-table td{padding:13px;border-bottom:1px solid #2c3747;color:#c1cad8;font-size:12px;max-width:280px;overflow-wrap:anywhere}
+.export-panel,.security-info{display:flex;align-items:center;gap:15px;padding:18px;border:1px solid var(--line);border-radius:13px;background:#141d2a;color:#9ec5fa}
+.export-panel>div,.security-info>div{min-width:0;flex:1;color:#edf2f8}
+.export-panel p,.security-info p,.security-info small{display:block;color:#8b99ac;font-size:12px;margin:5px 0 0;overflow-wrap:anywhere}
+.export-button,.primary-link,.secondary-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 14px;border-radius:10px;text-decoration:none;font-size:12px;font-weight:600;white-space:nowrap}
+.export-button,.primary-link{background:#285b94;border:1px solid #477eb8;color:white}
+.secondary-link{background:#172131;border:1px solid #34445c;color:#c5d0df}
+.not-found-shell{min-height:100dvh;display:grid;place-items:center;padding:20px;background:radial-gradient(ellipse at 50% 10%,#1b2b43 0,transparent 55%),#080b12}
+.not-found-card{width:min(100%,480px);padding:clamp(24px,5vw,42px);border:1px solid #2a394e;border-radius:20px;background:#101722;text-align:center;box-shadow:0 24px 90px #0006}
+.not-found-icon{width:58px;height:58px;border-radius:17px;background:#1a2e48;border:1px solid #34577e;color:#83b8ff;display:grid;place-items:center;margin:0 auto 24px}
+.not-found-card h1{font:600 25px 'Space Grotesk';margin:0 0 10px}
+.not-found-card>p:not(.eyebrow){color:#8d9aab;font-size:13px;line-height:1.6}
+.not-found-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+@media(max-width:760px){
+ .topbar{height:calc(64px + env(safe-area-inset-top));padding-top:env(safe-area-inset-top)}
+ .sidebar{padding-top:env(safe-area-inset-top)}
+ .main-content{padding-top:calc(86px + env(safe-area-inset-top));padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+ .section-page{padding:calc(80px + env(safe-area-inset-top)) 12px calc(24px + env(safe-area-inset-bottom))}
+ .section-card{padding:15px 12px;border-radius:14px}
+ .section-title{gap:11px;margin-bottom:17px}
+ .section-title h1{font-size:21px}
+ .section-description{font-size:12px;line-height:1.45}
+ .export-panel,.security-info{align-items:flex-start;flex-wrap:wrap;padding:14px}
+ .export-button{width:100%}
+ .data-table{min-width:640px}
+ .not-found-actions>*{flex:1}
+ .metric-card,.panel-card{min-width:0}
+}
+@media(max-width:380px){
+ .main-content{padding-left:11px;padding-right:11px}
+ .metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .metric-card{padding:12px}
+ .metric-card strong{font-size:14px}
+ .section-title h1{font-size:19px}
+ .section-symbol{width:42px;height:42px}
+}
