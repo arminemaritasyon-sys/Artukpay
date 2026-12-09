@@ -120,3 +120,26 @@
  .auth-card h1{font-size:26px}
  .auth-card .muted{margin-bottom:23px}
 }
+
+
+/* Minimal sign-in typography */
+.auth-minimal .auth-card{width:min(100%,460px);padding:42px 40px 30px}
+.auth-minimal .auth-card h1{font-size:36px;line-height:1.12;letter-spacing:-1.3px;margin:0 0 30px;font-weight:700}
+.auth-minimal .auth-card form{gap:21px}
+.auth-minimal .auth-card label{font-size:15px;font-weight:650;gap:9px}
+.auth-minimal .auth-card input{height:56px;font-size:16px;padding:0 16px;border-radius:11px}
+.auth-minimal .password-wrap .eye-button{top:12px;right:11px;width:32px;height:32px}
+.auth-minimal .auth-card .submit-button{height:56px;font-size:16px;font-weight:650;border-radius:11px;margin-top:4px}
+.auth-minimal .auth-card .switch-auth{font-size:14px;margin:25px 0 0}
+.auth-minimal .auth-card .switch-auth button{font-size:14px;font-weight:700}
+.auth-minimal .auth-brand .brand-name{font-size:20px;letter-spacing:1.8px}
+.auth-minimal .auth-brand .brand-mark{width:44px;height:44px;font-size:21px;border-radius:13px}
+@media(max-width:600px){
+ .auth-minimal{padding:100px 18px 28px}
+ .auth-minimal .auth-card{padding:30px 22px 25px;border-radius:16px}
+ .auth-minimal .auth-card h1{font-size:32px;margin-bottom:27px}
+ .auth-minimal .auth-card form{gap:19px}
+ .auth-minimal .auth-card label{font-size:15px}
+ .auth-minimal .auth-card input{height:55px;font-size:16px}
+ .auth-minimal .auth-card .submit-button{height:56px;font-size:16px}
+}
