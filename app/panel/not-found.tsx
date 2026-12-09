@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { ArrowLeft, Home, SearchX } from "lucide-react";
+export default function NotFound(){return <main className="not-found-shell"><div className="not-found-card"><div className="not-found-icon"><SearchX size={30}/></div><p className="eyebrow">ARTUKPAY / 404</p><h1>Bu sayfa bulunamadı</h1><p>Aradığınız adres mevcut değil veya taşınmış olabilir.</p><div className="not-found-actions"><Link href="/panel" className="primary-link"><Home size={17}/> Ana sayfa</Link><Link href="/" className="secondary-link"><ArrowLeft size={17}/> Geri dön</Link></div></div></main>}
