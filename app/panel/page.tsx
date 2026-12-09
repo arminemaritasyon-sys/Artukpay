@@ -1,12 +1,13 @@
 import { redirect } from "next/navigation";
 import { auth } from "@/lib/auth/server";
+import { ensureAdminProfile } from "@/lib/auth/access";
 import { pool } from "@/lib/db";
 import PanelShell from "./panel-shell";
 export const dynamic="force-dynamic";
 export default async function Panel(){
- const {data:session}=await auth.getSession(); if(!session?.user) redirect("/auth/sign-in");
- const access=await pool.query("select access_level from admin_profiles where user_id=$1 and is_active=true limit 1",[session.user.id]);
- if(!access.rowCount) redirect("/auth/no-access");
+ const {data:session}=await auth.getSession();
+ if(!session?.user) redirect("/auth/sign-in");
+ await ensureAdminProfile(session.user);
  let stats={approvedIn:"0,00",approvedOut:"0,00",pending:0,commission:"0,00"};
  let rows:any[]=[];
  try{
