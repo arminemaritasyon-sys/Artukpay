@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   applicationName: "ArtukPay",
   appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "ArtukPay" }
 };
-export const viewport: Viewport = { width: "device-width", initialScale: 1, maximumScale: 1, viewportFit: "cover", themeColor: "#090c13" };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#090c13" };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="tr"><body>{children}</body></html>;
 }
