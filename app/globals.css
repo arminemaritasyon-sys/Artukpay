@@ -143,3 +143,48 @@
  .auth-minimal .auth-card input{height:55px;font-size:16px}
  .auth-minimal .auth-card .submit-button{height:56px;font-size:16px}
 }
+
+
+/* Investment overview */
+.investment-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 20px}
+.investment-stat{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:19px 21px;display:grid;gap:10px;box-shadow:0 3px 12px #18201805}
+.investment-stat>span{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);font-weight:600}
+.investment-stat>strong{font-size:29px;line-height:1;font-weight:700;letter-spacing:-1px;color:var(--ink)}
+.investment-stat>small{font-size:13px;color:var(--muted);font-weight:600}
+.investment-stat.pending>span svg{color:#c18b35}.investment-stat.approved>span svg{color:#239767}.investment-stat.rejected>span svg{color:#d44c55}
+.investment-panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 3px 14px #18201805}
+.investment-panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.investment-panel-head h2{font-size:19px;letter-spacing:-.4px;font-weight:700;color:var(--ink);margin:0 0 5px}
+.investment-panel-head p{font-size:13px;color:var(--muted);margin:0}
+.investment-total{font-size:12px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:30px;padding:7px 11px;white-space:nowrap}
+.investment-list{display:grid;gap:10px}
+.investment-item{display:grid;grid-template-columns:46px minmax(170px,1fr) auto auto;align-items:center;gap:15px;padding:17px;border:1px solid var(--line);border-radius:13px;background:var(--paper);min-width:0;transition:border-color .15s,background .15s}
+.investment-item:hover{border-color:#b8c8b8;background:var(--surface)}
+.investment-avatar{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--soft);color:var(--accent)}
+.investment-info{min-width:0;display:grid;gap:8px}
+.investment-name-line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.investment-name-line>strong{font-size:15px;font-weight:700;color:var(--ink)}
+.investment-status{font-size:10px;font-weight:700;padding:5px 9px;border-radius:30px;background:var(--surface);color:var(--muted);white-space:nowrap}
+.investment-status.is-pending{background:#fff5df;color:#9a6b1e}
+.investment-status.is-approved{background:#e8f6ed;color:#25834f}
+.investment-status.is-rejected{background:#fff0ef;color:#c44a4a}
+.investment-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.investment-meta span{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:var(--muted)}
+.investment-description{margin:0;font-size:11px;color:var(--muted);overflow-wrap:anywhere}
+.investment-value{display:grid;gap:5px;text-align:right;white-space:nowrap}
+.investment-value strong{font-size:18px;letter-spacing:-.4px;color:var(--ink)}
+.investment-value small{font-size:11px;color:var(--muted)}
+.investment-actions{min-width:184px}
+.investment-actions>div{min-width:0!important;justify-content:flex-end!important}
+.investment-actions button{min-height:40px!important;padding:0 13px!important;border-radius:9px!important;font-size:12px!important;font-weight:700!important}
+.investment-empty{display:grid;justify-items:center;gap:8px;padding:48px 15px;color:var(--muted);text-align:center}
+.investment-empty svg{color:var(--accent);margin-bottom:4px}
+.investment-empty strong{font-size:15px;color:var(--ink)}
+.investment-empty span{font-size:12px}
+:root[data-theme="dark"] .investment-stat,:root[data-theme="dark"] .investment-panel,:root[data-theme="dark"] .investment-item{background:#090909;border-color:#242424}
+:root[data-theme="dark"] .investment-item:hover{background:#111;border-color:#444}
+:root[data-theme="dark"] .investment-status.is-pending{background:#332817;color:#e7bd6c}
+:root[data-theme="dark"] .investment-status.is-approved{background:#142b1d;color:#83d7a1}
+:root[data-theme="dark"] .investment-status.is-rejected{background:#321d1d;color:#f08d8d}
+@media(max-width:900px){.investment-item{grid-template-columns:42px minmax(0,1fr) auto;gap:12px}.investment-actions{grid-column:2/-1;min-width:0}.investment-actions>div{justify-content:flex-start!important}.investment-value{grid-column:3;grid-row:1;text-align:right}.investment-info{grid-column:2;grid-row:1}}
+@media(max-width:600px){.investment-summary{gap:8px;margin-bottom:12px}.investment-stat{padding:13px 11px;border-radius:12px;gap:8px}.investment-stat>span{font-size:10px;gap:5px}.investment-stat>span svg{width:14px;height:14px}.investment-stat>strong{font-size:22px}.investment-stat>small{font-size:10px}.investment-panel{padding:15px 11px;border-radius:13px}.investment-panel-head{margin-bottom:12px}.investment-panel-head h2{font-size:17px}.investment-panel-head p{font-size:11px}.investment-item{grid-template-columns:38px minmax(0,1fr);gap:10px;padding:13px 11px;border-radius:12px}.investment-avatar{width:38px;height:38px}.investment-info{grid-column:2;grid-row:1;gap:7px}.investment-name-line{gap:7px}.investment-name-line>strong{font-size:13px}.investment-meta{gap:8px}.investment-meta span{font-size:10px}.investment-value{grid-column:2;grid-row:2;text-align:left;display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}.investment-value strong{font-size:18px}.investment-value small{font-size:10px}.investment-description{font-size:10px}.investment-actions{grid-column:1/-1;grid-row:3}.investment-actions>div{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important}.investment-actions button{width:100%;min-height:43px!important;font-size:12px!important}.investment-actions [role="alert"]{grid-column:1/-1}.investment-total{font-size:10px;padding:6px 9px}}
